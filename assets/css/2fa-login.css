@@ -1,0 +1,148 @@
+/**
+ * 2FA Login Page Styles
+ */
+
+.two-fa-lockout-box {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 26px 20px;
+	margin-bottom: 20px;
+	text-align: center;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.two-fa-lockout-icon-circle {
+	width: 56px;
+	height: 56px;
+	border-radius: 50%;
+	background: #fee2e2;
+	color: #dc2626;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	margin-bottom: 14px;
+}
+
+.two-fa-lockout-icon-circle .dashicons {
+	font-size: 30px;
+	width: 30px;
+	height: 30px;
+}
+
+.two-fa-lockout-box h3 {
+	margin: 0 0 8px;
+	font-size: 17px;
+	font-weight: 700;
+	color: #1e293b;
+}
+
+.two-fa-lockout-subtext {
+	color: #64748b;
+	font-size: 13px;
+	line-height: 1.5;
+	margin: 0 0 16px;
+}
+
+.two-fa-lockout-timer-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	background: #f8fafc;
+	border: 1px solid #cbd5e1;
+	border-radius: 30px;
+	padding: 7px 16px;
+	margin-bottom: 16px;
+	font-size: 13.5px;
+	color: #334155;
+}
+
+.two-fa-lockout-timer-pill .dashicons {
+	color: #dc2626;
+	font-size: 17px;
+	width: 17px;
+	height: 17px;
+}
+
+.two-fa-lockout-timer-pill strong {
+	font-size: 16px;
+	letter-spacing: 1px;
+	color: #0f172a;
+	font-family: monospace, sans-serif;
+}
+
+.two-fa-lockout-footer-note {
+	font-size: 12px;
+	color: #94a3b8;
+	line-height: 1.4;
+	margin: 0 0 18px;
+}
+
+.two-fa-lockout-back {
+	margin: 0;
+}
+
+.two-fa-lockout-back .button {
+	width: 100%;
+	text-align: center;
+	box-sizing: border-box;
+}
+
+.two-fa-intro {
+	font-size: 13.5px;
+	color: #50575e;
+	margin-bottom: 16px;
+	line-height: 1.5;
+}
+
+#login form input[name="two_fa_otp"],
+#login form input[name="2fa_otp"] {
+	font-size: 22px;
+	letter-spacing: 4px;
+	text-align: center;
+	padding: 6px 12px;
+}
+
+.two-fa-email-fallback-wrap {
+	margin-top: 20px;
+	text-align: center;
+}
+
+.two-fa-divider {
+	border: 0;
+	height: 1px;
+	background: #e2e8f0;
+	margin: 20px 0 15px;
+}
+
+.two-fa-fallback-text {
+	font-size: 12.5px;
+	color: #64748b;
+	margin: 0 0 10px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 5px;
+}
+
+.two-fa-fallback-text .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	color: #64748b;
+}
+
+.two-fa-email-btn {
+	width: 100%;
+	text-align: center;
+	font-size: 12.5px !important;
+	padding: 4px 10px !important;
+	height: auto !important;
+	line-height: 2 !important;
+}
+
+.two-fa-notice-success {
+	border-left-color: #00a32a !important;
+	background: #f0fdf4 !important;
+	color: #166534 !important;
+}

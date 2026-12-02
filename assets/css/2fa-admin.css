@@ -1,0 +1,628 @@
+/*
+ * 2FA Khalaf — Admin Styles
+ */
+
+/* ── Status badges ────────────────────────────────────────────────── */
+.two-fa-badge {
+	display: inline-block;
+	padding: 4px 12px;
+	border-radius: 4px;
+	font-weight: 600;
+	font-size: 13px;
+}
+
+.two-fa-badge--enabled {
+	background: #d4edda;
+	color: #155724;
+	border: 1px solid #c3e6cb;
+}
+
+.two-fa-badge--disabled {
+	background: #fff3cd;
+	color: #856404;
+	border: 1px solid #ffeeba;
+}
+
+.two-fa-badge-self {
+	display: inline-block;
+	background: #2271b1;
+	color: #fff;
+	font-size: 11px;
+	font-weight: 700;
+	padding: 1px 6px;
+	border-radius: 3px;
+	margin-left: 4px;
+	text-transform: uppercase;
+}
+
+/* ── Dedicated page card & layout ─────────────────────────────────── */
+.two-fa-khalaf-page .two-fa-khalaf-card,
+.two-fa-settings-wrap .two-fa-card {
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	border-radius: 6px;
+	padding: 24px 28px;
+	width: 100%;
+	max-width: 100%;
+	box-sizing: border-box;
+	margin-top: 16px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.two-fa-khalaf-page .two-fa-status-row {
+	font-size: 14px;
+	margin-bottom: 0;
+}
+
+.two-fa-khalaf-page h2,
+.two-fa-settings-wrap h2 {
+	font-size: 16px;
+	margin-top: 0;
+}
+
+/* ── Setup steps ──────────────────────────────────────────────────── */
+.two-fa-steps {
+	margin: 0 0 20px;
+	padding-left: 20px;
+	line-height: 1.9;
+}
+
+/* ── QR Code ──────────────────────────────────────────────────────── */
+.two-fa-qr-wrap {
+	margin: 12px 0 20px;
+	display: inline-block;
+	padding: 10px;
+	border: 1px solid #ddd;
+	border-radius: 6px;
+	background: #fff;
+}
+
+.two-fa-qr-canvas img,
+.two-fa-qr-canvas canvas {
+	display: block;
+}
+
+/* ── Manual secret ────────────────────────────────────────────────── */
+.two-fa-secret-label {
+	margin: 0 0 6px;
+	font-weight: 600;
+}
+
+.two-fa-secret-wrap {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 20px;
+}
+
+.two-fa-secret {
+	background: #f6f7f7;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	padding: 7px 12px;
+	font-size: 15px;
+	letter-spacing: 1.5px;
+	user-select: all;
+}
+
+/* ── OTP input ────────────────────────────────────────────────────── */
+.two-fa-otp-label {
+	font-weight: 600;
+}
+
+.two-fa-verify-form input[type="text"] {
+	font-size: 20px;
+	letter-spacing: 3px;
+	width: 180px;
+	text-align: center;
+}
+
+/* ── Backup codes reveal ──────────────────────────────────────────── */
+.two-fa-backup-list {
+	list-style: none;
+	padding: 0;
+	margin: 14px 0 18px;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+	gap: 12px;
+	width: 100%;
+	max-width: 100%;
+	box-sizing: border-box;
+}
+
+.two-fa-backup-list li code {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 10px 14px;
+	font-size: 15px;
+	font-weight: 600;
+	display: block;
+	text-align: center;
+	letter-spacing: 1.5px;
+	color: #1d2327;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+/* ── Profile page badge row ───────────────────────────────────────── */
+.two-fa-badge + .button {
+	vertical-align: middle;
+}
+
+/* ── Backup codes action buttons ──────────────────────────────────── */
+.two-fa-backup-notice {
+	width: 100% !important;
+	max-width: 100% !important;
+	box-sizing: border-box;
+	margin: 16px 0;
+	padding: 18px 24px;
+	border-radius: 6px;
+}
+
+.two-fa-backup-actions {
+	margin-top: 16px;
+	display: flex !important;
+	flex-direction: row !important;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.two-fa-backup-actions form {
+	display: inline-flex !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.two-fa-backup-actions .button {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0 !important;
+	height: 32px;
+	line-height: 30px;
+}
+
+/* ── App Download Banner (Inside User Setup Wizard) ───────────────── */
+.two-fa-apps-banner {
+	background: #f0f6fc;
+	border: 1px solid #c8d7e1;
+	border-radius: 6px;
+	padding: 14px 16px;
+	margin-bottom: 20px;
+	max-width: 580px;
+}
+
+.two-fa-apps-banner-header {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 13.5px;
+	color: #0c3451;
+	margin-bottom: 10px;
+}
+
+.two-fa-apps-banner-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.two-fa-app-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px 12px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 20px;
+	font-size: 12.5px;
+	font-weight: 500;
+	color: #2c3338;
+	text-decoration: none;
+	transition: all 0.15s ease-in-out;
+}
+
+.two-fa-app-chip:hover {
+	background: #2271b1;
+	color: #fff;
+	border-color: #2271b1;
+}
+
+.two-fa-app-chip .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+.two-fa-chip-img {
+	width: 18px;
+	height: 18px;
+	border-radius: 4px;
+	object-fit: contain;
+	vertical-align: middle;
+	flex-shrink: 0;
+}
+
+/* ── Settings Header Bar ──────────────────────────────────────────── */
+.two-fa-header-bar {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 20px 0 16px;
+}
+
+.two-fa-header-bar h1 {
+	margin: 0;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 22px;
+}
+
+.two-fa-header-bar .dashicons-shield {
+	color: #2271b1;
+	font-size: 26px;
+	width: 26px;
+	height: 26px;
+}
+
+.two-fa-version-tag {
+	background: #e5e5e5;
+	color: #50575e;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 2px 8px;
+	border-radius: 10px;
+}
+
+/* ── Tab Navigation (JavaScript Pure) ─────────────────────────────── */
+.two-fa-tab-nav {
+	margin-bottom: 0;
+	border-bottom: 1px solid #ccd0d4;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+.two-fa-tab-nav .nav-tab {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	cursor: pointer;
+	padding: 8px 16px;
+	font-size: 13px;
+	border-bottom: none;
+}
+
+.two-fa-tab-nav .nav-tab .dashicons {
+	font-size: 17px;
+	width: 17px;
+	height: 17px;
+	color: #646970;
+}
+
+.two-fa-tab-nav .nav-tab-active .dashicons {
+	color: #2271b1;
+}
+
+/* ── Toggle Switch (iOS Style) ────────────────────────────────────── */
+.two-fa-toggle-switch {
+	position: relative;
+	display: inline-block;
+	width: 44px;
+	height: 24px;
+	vertical-align: middle;
+	margin-right: 8px;
+}
+
+.two-fa-toggle-switch input {
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+
+.two-fa-slider {
+	position: absolute;
+	cursor: pointer;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: #ccc;
+	transition: 0.25s;
+	border-radius: 24px;
+}
+
+.two-fa-slider:before {
+	position: absolute;
+	content: "";
+	height: 18px;
+	width: 18px;
+	left: 3px;
+	bottom: 3px;
+	background-color: white;
+	transition: 0.25s;
+	border-radius: 50%;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.two-fa-toggle-switch input:checked + .two-fa-slider {
+	background-color: #2271b1;
+}
+
+.two-fa-toggle-switch input:focus + .two-fa-slider {
+	box-shadow: 0 0 1px #2271b1;
+}
+
+.two-fa-toggle-switch input:checked + .two-fa-slider:before {
+	transform: translateX(20px);
+}
+
+.two-fa-toggle-label {
+	font-weight: 500;
+	font-size: 13px;
+	vertical-align: middle;
+}
+
+/* ── Admin Exclusion User List ────────────────────────────────────── */
+.two-fa-user-checkbox-list {
+	max-height: 220px;
+	overflow-y: auto;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 10px 14px;
+	background: #fdfdfd;
+	max-width: 520px;
+}
+
+.two-fa-user-item {
+	display: flex;
+	align-items: center;
+	padding: 6px 0;
+	border-bottom: 1px solid #f0f0f1;
+	font-size: 13px;
+	cursor: pointer;
+}
+
+.two-fa-user-item:last-child {
+	border-bottom: none;
+}
+
+.two-fa-user-item input[type="checkbox"] {
+	margin-right: 10px;
+}
+
+.two-fa-user-login {
+	color: #646970;
+	font-size: 12px;
+	margin-left: 6px;
+}
+
+/* ── Bulk Action Buttons (Select All / Deselect All) ──────────────── */
+.two-fa-bulk-actions {
+	display: flex;
+	gap: 8px;
+	margin-bottom: 12px;
+	align-items: center;
+}
+
+.two-fa-bulk-actions .button {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	font-size: 12px;
+	padding: 2px 10px;
+	background: #f6f7f7;
+	border-color: #c3c4c7;
+	cursor: pointer;
+}
+
+.two-fa-bulk-actions .button:hover {
+	background: #f0f0f1;
+	border-color: #2271b1;
+	color: #2271b1;
+}
+
+.two-fa-bulk-actions .dashicons {
+	font-size: 15px;
+	width: 15px;
+	height: 15px;
+}
+
+/* ── Role Grid ────────────────────────────────────────────────────── */
+.two-fa-role-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 10px;
+	max-width: 680px;
+}
+
+.two-fa-role-card {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 5px;
+	padding: 10px 12px;
+	font-size: 13px;
+	cursor: pointer;
+	transition: background 0.15s;
+}
+
+.two-fa-role-card:hover {
+	background: #edf2f7;
+}
+
+.two-fa-role-card code {
+	margin-left: auto;
+	font-size: 11px;
+	color: #646970;
+}
+
+/* ── Authenticator Apps Showcase Cards (Tab 4) ────────────────────── */
+.two-fa-apps-showcase {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 16px;
+	margin-top: 18px;
+}
+
+.two-fa-app-card {
+	display: flex;
+	gap: 16px;
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-radius: 8px;
+	padding: 18px;
+	align-items: flex-start;
+}
+
+.two-fa-app-icon {
+	width: 52px;
+	height: 52px;
+	border-radius: 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+	padding: 6px;
+	box-sizing: border-box;
+}
+
+.two-fa-app-icon img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	border-radius: 6px;
+}
+
+.two-fa-app-icon .dashicons {
+	font-size: 24px;
+	width: 24px;
+	height: 24px;
+	color: #fff;
+}
+
+.two-fa-app-info h3 {
+	margin: 0 0 6px;
+	font-size: 15px;
+}
+
+.two-fa-app-info p {
+	margin: 0 0 12px;
+	font-size: 12.5px;
+	color: #646970;
+	line-height: 1.5;
+}
+
+.two-fa-store-buttons {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.two-fa-btn-store {
+	display: inline-flex !important;
+	align-items: center;
+	gap: 6px;
+	font-size: 12px !important;
+	padding: 4px 10px !important;
+	background: #fff !important;
+	border-color: #ccd0d4 !important;
+}
+
+.two-fa-btn-store:hover {
+	border-color: #2271b1 !important;
+	color: #2271b1 !important;
+}
+
+/* ── Submit Bar ───────────────────────────────────────────────────── */
+.two-fa-submit-bar {
+	margin-top: 20px;
+	padding: 16px 0;
+}
+
+/* ── Badges & Notification Elements ──────────────────────────────── */
+.two-fa-tab-badge {
+	display: inline-block;
+	vertical-align: middle;
+	margin-left: 6px;
+	padding: 0 6px;
+	min-width: 18px;
+	height: 18px;
+	line-height: 18px;
+	font-size: 11px;
+	font-weight: 700;
+	color: #fff;
+	background: #d63638;
+	border-radius: 9px;
+	text-align: center;
+}
+
+.two-fa-badge-primary-admin {
+	display: inline-block;
+	background: #135e96;
+	color: #fff;
+	font-size: 10px;
+	font-weight: 700;
+	padding: 2px 7px;
+	border-radius: 3px;
+	margin-left: 5px;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+.two-fa-badge-delegated-admin {
+	display: inline-block;
+	background: #008a20;
+	color: #fff;
+	font-size: 10px;
+	font-weight: 700;
+	padding: 2px 7px;
+	border-radius: 3px;
+	margin-left: 5px;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+/* ── Global Enforcement Banner ───────────────────────────────────── */
+.two-fa-enforcement-banner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+	flex-wrap: wrap;
+	background: #fff;
+	border-left: 4px solid #d63638;
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+	padding: 16px 20px;
+	margin: 16px 0;
+}
+
+.two-fa-enforcement-banner h3 {
+	margin: 0 0 6px;
+	font-size: 15px;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	color: #1d2327;
+}
+
+.two-fa-enforcement-banner .dashicons-shield-alt {
+	color: #d63638;
+	font-size: 22px;
+	width: 22px;
+	height: 22px;
+}
+
+.two-fa-enforcement-banner p {
+	margin: 0;
+	font-size: 13.5px;
+	color: #50575e;
+}
+
